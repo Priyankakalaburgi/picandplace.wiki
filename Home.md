@@ -33,4 +33,5 @@ Problem definition version 1.1|
 Design a robot which pics and places objects(boxes) of shapes square and triangle in to their respective bins which is portable,has less maintenance and should be used in tough places.|
 
 ## 1.2 Identify constraints
-1)Cost of cargo should not exceed 
+1)Budget of the robot should be around Rs.5000
+2) 
