@@ -32,6 +32,15 @@ Problem definition version 1.1|
 ------------------------------|
 Design a robot which pics and places objects(boxes) of shapes square and triangle in to their respective bins which is portable,has less maintenance and should be used in tough places.|
 
-## 1.2 Identify constraints
-1)Budget of the robot should be around Rs.5000
-2) 
+## 1.3 Identify constraints
+1)Budget of the robot should be around Rs.5000.
+2)The robot should weigh maximum 2kgs.
+3)The weight of objects should maximum 200gms.
+
+Problem definition version 1.2|
+-------------------------------|
+Design a robot which pics and places objects(boxes) of shapes square and triangle into their respective bins which is portable,has less maintenance and should be used in tough places.The cost of the robot should be around Rs.5000.The maximum weight of the robot should be 2kgs.The maximum weight of the objects should be 200gms.|
+ 
+Problem definition version 1.3|
+--------------------------------|
+Design a robot which pics and places objects(boxes) of shapes square and triangle into their respective bins which is portable,has less maintenance and should be used in tough places.The cost of the robot should be around Rs.5000. The maximum weight of the robot should be 2kgs.The maximum weight of the objectives should be 200gms.The movement of the robot should be controlled by remote.The robot should have a mechanical arm to hold the objects.The robot should be easy to use.| 
