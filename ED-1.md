@@ -72,7 +72,7 @@ Design a robot which pics and places objects(boxes) of shapes square and triangl
 |Picking and placing |Gripper| Vaccum |Hook |Movement of bots| 
 # CONCEPTUAL DESIGN.
 
-
+# PERTINENT INFORMATION
 # EXISTING SOLUTIONS
 ### MPL160 II[Motoman robots]:
 ![](https://www.motoman.com/hs-fs/hubfs/Blog_Robots/Application_Robot_Page_Images/img_MPL160II_600px.jpg?t=1539092734439&width=450&name=img_MPL160II_600px.jpg)|
