@@ -73,6 +73,8 @@ Design a robot which pics and places objects(boxes) of shapes square and triangl
 # CONCEPTUAL DESIGN.
 ![img_20181128_230230690](https://user-images.githubusercontent.com/42570402/49506049-188c3680-f8a3-11e8-908f-38a052ac6d78.jpg)
 
+![img_20181128_230249337](https://user-images.githubusercontent.com/42570402/49506240-9cdeb980-f8a3-11e8-8ccd-164c51c66c26.jpg)
+
 # PERTINENT INFORMATION
 # EXISTING SOLUTIONS
 ### MPL160 II[Motoman robots]:
