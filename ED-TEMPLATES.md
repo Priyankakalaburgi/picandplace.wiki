@@ -78,6 +78,7 @@ Design a robot which pics and places objects(boxes) of shapes square and triangl
 ## CONCEPT 3
 ![img_20181128_230320265](https://user-images.githubusercontent.com/42570402/49506430-124a8a00-f8a4-11e8-90a0-268ae6834376.jpg)
 ## CONCEPT 4(SELECTED)
+![img_20181205_115449390](https://user-images.githubusercontent.com/42570402/49506661-9b61c100-f8a4-11e8-8c43-2929516a710c.jpg)
 
 # PERTINENT INFORMATION
 # EXISTING SOLUTIONS
