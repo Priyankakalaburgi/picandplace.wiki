@@ -44,6 +44,34 @@ Design a robot which pics and places objects(boxes) of shapes square and triangl
 Problem definition version 1.3|
 --------------------------------|
 Design a robot which pics and places objects(boxes) of shapes square and triangle into their respective bins which is portable,has less maintenance and should be used in tough places.The cost of the robot should be around Rs.5000. The maximum weight of the robot should be 2kgs.The maximum weight of the objectives should be 200gms.The movement of the robot should be controlled by remote.The robot should have a mechanical arm to hold the objects.The robot should be easy to use.|
+## Write the use case diagram to represent the above system
+### 1Conveyor belt mechanism
+### 2Controlling the robot
+### Functional structure(write detailed system sub functions for each use case)
+|Use case 1|Sub function List|
+|----------|-----------------|
+|Conveyor Belt Mechanism |Action done by the system|
+||DC Runs & Conveyor Belt Moves|
+||Planned object moves|
+||Ultrasonic sensor works|
+||Object is stopped at a distance|
+
+|Use case 2|Sub functions List|
+|-----------|------------------|
+|Controlling the robot| Action done by the system|
+||System reads the command|
+||Senses the position of the object based on ultrasonic sensor|
+||pics the object|
+||Places the object to the bin|
+### Complete the morphological chart by exploring the other alternative means of achiving the sub functions.
+
+|Functions|Mean 1| Mean 2 | Mean 3| Mean 4|
+|----------|-------|---------|------|--------|
+|Movement of conveyor belt |DC motor |Stepper Motor|Servo motor|
+|Object sensing |Ultrasonic sensor|IR sensor|RGB sensor|
+|Picking and placing |Gripper| Vaccum |Hook |Movement of bots| 
+# CONCEPTUAL DESIGN
+
 # EXISTING SOLUTIONS
 ### MPL160 II[Motoman robots]:
 ![](https://www.motoman.com/hs-fs/hubfs/Blog_Robots/Application_Robot_Page_Images/img_MPL160II_600px.jpg?t=1539092734439&width=450&name=img_MPL160II_600px.jpg)|
