@@ -65,14 +65,13 @@ Design a robot which pics and places objects(boxes) of shapes square and triangl
 ||Places the object to the bin|
 ### Complete the morphological chart by exploring the other alternative means of achiving the sub functions.
 
-|Functions|Mean 1| Mean 2 | Mean 3| Mean 4|https://user-images.githubusercontent.com/42570402/49493458-3ac18c80-f882-11e8-9f95-373550869660.jpg
+|Functions|Mean 1| Mean 2 | Mean 3| Mean 4|
 |----------|-------|---------|------|--------|
 |Movement of conveyor belt |DC motor |Stepper Motor|Servo motor|
 |Object sensing |Ultrasonic sensor|IR sensor|RGB sensor|
 |Picking and placing |Gripper| Vaccum |Hook |Movement of bots| 
-# CONCEPTUAL DESIGNhttps:
-https://user-images.githubusercontent.com/42570402/49493458-3ac18c80-f882-11e8-9f95-373550869660.jpg
-//user-images.githubusercontent.com/42570402/49493458-3ac18c80-f882-11e8-9f95-373550869660.jpg
+# CONCEPTUAL DESIGN.
+
 
 # EXISTING SOLUTIONS
 ### MPL160 II[Motoman robots]:
