@@ -71,6 +71,7 @@ Design a robot which pics and places objects(boxes) of shapes square and triangl
 |Object sensing |Ultrasonic sensor|IR sensor|RGB sensor|
 |Picking and placing |Gripper| Vaccum |Hook |Movement of bots| 
 # CONCEPTUAL DESIGN.
+![img_20181128_230230690](https://user-images.githubusercontent.com/42570402/49506049-188c3680-f8a3-11e8-908f-38a052ac6d78.jpg)
 
 # PERTINENT INFORMATION
 # EXISTING SOLUTIONS
